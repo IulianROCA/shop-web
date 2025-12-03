@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ro" xmlns:th="http://www.thymeleaf.org">
+
+<head th:replace="layout/head :: head(${pageTitle})"></head>
+
+<body th:replace="layout/base :: layout(~{::section})">
+
+<section class="card">
+    <h2 th:text="${welcomeMessage}">Salut!</h2>
+
+    <p>Aceasta este prima pagină a aplicației tale cu Spring Boot + Thymeleaf.</p>
+    <p>De aici vom construi treptat: catalog produse, comenzi, cont utilizator etc.</p>
+</section>
+
+</body>
+</html>

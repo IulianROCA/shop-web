@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ro" xmlns:th="http://www.thymeleaf.org">
+
+<head th:replace="layout/head :: head('Eroare aplicație')"></head>
+
+<body th:replace="layout/base :: layout(~{::section})">
+
+<section class="card" style="text-align: center;">
+    <h2>A apărut o eroare</h2>
+    <p>
+        Ne pare rău, a apărut o eroare neașteptată în aplicație.
+        Te rugăm să încerci din nou sau să revii mai târziu.
+    </p>
+
+    <p th:if="${errorMessage != null}" th:text="${errorMessage}"
+       style="margin-top: 1rem; font-style: italic;">
+        Mesaj de eroare.
+    </p>
+
+    <p style="margin-top: 1rem;">
+        <a href="/" class="nav__item">Înapoi la Acasă</a> |
+        <a href="/products" class="nav__item">Vezi produsele</a>
+    </p>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ro" xmlns:th="http://www.thymeleaf.org">
+
+<head th:replace="layout/head :: head(${pageTitle})"></head>
+
+<body th:replace="layout/base :: layout(~{::section})">
+
+<section class="card">
+    <h2>Admin – Produse</h2>
+
+    <p>
+        Aceasta este macheta paginii de administrare a produselor.
+        Momentan este doar interfață, fără conexiune la o bază de date.
+    </p>
+
+    <p>
+        <a class="button" href="#">Adaugă produs nou</a>
+    </p>
+
+    <table class="table">
+        <thead>
+        <tr>
+            <th>ID</th>
+            <th>Denumire</th>
+            <th>Preț</th>
+            <th>Stoc</th>
+            <th>Acțiuni</th>
+        </tr>
+        </thead>
+        <tbody>
+
+        <tr class="table__row">
+            <td>101</td>
+            <td>Set plăci MDF</td>
+            <td>49 lei</td>
+            <td>
+                <span class="badge badge--status-active">În stoc</span>
+            </td>
+            <td>
+                <a href="#" class="button button--secondary">Editează</a>
+                <a href="#" class="button button--secondary">Șterge</a>
+            </td>
+        </tr>
+
+        <tr class="table__row">
+            <td>102</td>
+            <td>Cutie personalizată</td>
+            <td>89 lei</td>
+            <td>
+                <span class="badge badge--status-disabled">Stoc epuizat</span>
+            </td>
+            <td>
+                <a href="#" class="button button--secondary">Editează</a>
+                <a href="#" class="button button--secondary">Șterge</a>
+            </td>
+        </tr>
+
+        <tr class="table__row">
+            <td>103</td>
+            <td>Decor lemn laser</td>
+            <td>29 lei</td>
+            <td>
+                <span class="badge badge--status-active">În stoc</span>
+            </td>
+            <td>
+                <a href="#" class="button button--secondary">Editează</a>
+                <a href="#" class="button button--secondary">Șterge</a>
+            </td>
+        </tr>
+
+        </tbody>
+    </table>
+
+    <p>
+        În viitor, aici vei putea adăuga, edita și gestiona produsele afișate în magazin.
+    </p>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ro" xmlns:th="http://www.thymeleaf.org">
+
+<head th:replace="layout/head :: head(${pageTitle})"></head>
+
+<body th:replace="layout/base :: layout(~{::section})">
+
+<section class="card">
+    <h2 th:text="${heading}">Lista de produse</h2>
+
+    <p th:text="${introText}">
+        Aici va apărea lista de produse tăiate / gravate cu laser.
+    </p>
+
+    <div th:if="${products != null and !products.isEmpty()}">
+        <ul class="product-list">
+            <li th:each="product : ${products}" class="product-card">
+                <h3 th:text="${product.name}">Nume produs</h3>
+                <p th:text="${product.description}">Descriere produs</p>
+                <p class="product-price">
+                    <span th:text="${product.priceInLei}">0</span> lei
+                </p>
+            </li>
+        </ul>
+    </div>
+
+    <div th:if="${products == null or products.isEmpty()}">
+        <p>Momentan nu există produse disponibile.</p>
+    </div>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ro" xmlns:th="http://www.thymeleaf.org">
+
+<head th:replace="layout/head :: head(${pageTitle})"></head>
+
+<body th:replace="layout/base :: layout(~{::section})">
+
+<section class="card">
+    <h2>Înregistrare cont</h2>
+
+    <p>
+        Creează-ți un cont pentru a salva proiecte, comenzi și preferințe.
+        Toate câmpurile de mai jos sunt obligatorii.
+    </p>
+
+    <form th:action="@{/account/register}" method="post" class="contact-form">
+
+        <div>
+            <label for="firstName">Prenume</label>
+            <input type="text" id="firstName" name="firstName" required>
+        </div>
+
+        <div>
+            <label for="lastName">Nume</label>
+            <input type="text" id="lastName" name="lastName" required>
+        </div>
+
+        <div>
+            <label for="email">Adresă de e-mail</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+
+        <div>
+            <label for="password">Parolă</label>
+            <input type="password" id="password" name="password" minlength="6" required>
+        </div>
+
+        <div>
+            <label for="confirmPassword">Confirmă parola</label>
+            <input type="password" id="confirmPassword" name="confirmPassword" minlength="6" required>
+        </div>
+
+        <div>
+            <label>
+                <input type="checkbox" name="acceptTerms" required>
+                Accept termenii și condițiile.
+            </label>
+        </div>
+
+        <button type="submit">
+            Creează cont
+        </button>
+    </form>
+
+    <!-- AICI este zona pentru Google / Facebook -->
+    <div class="auth-social">
+        <div class="auth-social__separator">
+            <span>SAU</span>
+        </div>
+
+        <div class="auth-social__buttons">
+            <a th:href="@{/oauth2/authorization/google}"
+               class="button button--social button--google"
+               role="button">
+                Continuă cu Google
+            </a>
+
+            <a th:href="@{/oauth2/authorization/facebook}"
+               class="button button--social button--facebook"
+               role="button">
+                Continuă cu Facebook
+            </a>
+        </div>
+    </div>
+
+</section>
+
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ro" xmlns:th="http://www.thymeleaf.org">
+
+<head th:replace="layout/head :: head(${pageTitle})"></head>
+
+<body th:replace="layout/base :: layout(~{::section})">
+
+<section class="card">
+    <h2>Admin – Comenzi</h2>
+
+    <p>
+        Aceasta este pagina de administrare a comenzilor.
+        Momentan folosim date de test din memorie, fără bază de date reală.
+    </p>
+
+    <table class="table">
+        <thead>
+        <tr>
+            <th>ID comandă</th>
+            <th>Utilizator</th>
+            <th>Data</th>
+            <th>Status</th>
+            <th>Total</th>
+            <th>Acțiuni</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="table__row" th:each="order : ${orders}">
+            <td th:text="${order.orderNumber}">#10001</td>
+            <td th:text="${order.customerName}">demo-user</td>
+            <td th:text="${order.orderDate}">01.12.2025</td>
+            <td>
+                <span class="badge"
+                      th:classappend="' ' + ${order.status.cssClass}"
+                      th:text="${order.status.displayName}">
+                    Livrată
+                </span>
+            </td>
+            <td th:text="${order.totalAmount} + ' lei'">212 lei</td>
+            <td>
+                <a th:href="@{/admin/orders/{id}(id=${order.id})}">
+                    Vezi detalii
+                </a>
+            </td>
+        </tr>
+        </tbody>
+    </table>
+
+    <p>
+        Ulterior vei putea filtra comenzile după status, utilizator și perioadă,
+        precum și actualiza statusul acestora.
+    </p>
+</section>
+
+</body>
+</html>

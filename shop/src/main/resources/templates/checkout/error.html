@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ro" xmlns:th="http://www.thymeleaf.org">
+
+<head th:replace="layout/head :: head(${pageTitle})"></head>
+
+<body th:replace="layout/base :: layout(~{::section})">
+
+<section class="card">
+    <h2>Eroare la trimiterea comenzii</h2>
+
+    <div class="alert alert--error">
+        <p>
+            Din păcate comanda nu a putut fi trimisă către procesare. În versiunea reală,
+            aici va fi afișat motivul exact (ex: plata respinsă, stoc insuficient,
+            eroare de comunicare cu procesatorul).
+        </p>
+    </div>
+
+    <h3>Ce poți face?</h3>
+    <ul>
+        <li>verifică informațiile comenzii;</li>
+        <li>încearcă din nou mai târziu;</li>
+        <li>dacă problema persistă, contactează-ne.</li>
+    </ul>
+
+    <p>
+        <a class="button button--secondary" th:href="@{/checkout}">Înapoi la checkout</a>
+    </p>
+</section>
+
+</body>
+</html>

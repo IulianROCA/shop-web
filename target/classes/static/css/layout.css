@@ -1,0 +1,15 @@
+/* =========================================
+   LAYOUT GLOBAL
+   ========================================= */
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+.main {
+    flex: 1;
+    max-width: 960px;
+    margin: 2rem auto;
+    padding: 0 1rem 3rem 1rem;
+}

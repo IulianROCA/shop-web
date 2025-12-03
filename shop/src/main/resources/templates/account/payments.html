@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ro" xmlns:th="http://www.thymeleaf.org">
+
+<head th:replace="layout/head :: head(${pageTitle})"></head>
+
+<body th:replace="layout/base :: layout(~{::section})">
+
+<section class="card">
+    <h2>Metode de plată</h2>
+
+    <p>
+        Aici vor fi afișate metodele de plată salvate pentru contul tău.
+        În acest moment este doar o machetă de interfață, fără plăți reale.
+    </p>
+
+    <ul>
+        <li>
+            Card VISA **** 4242 – card implicit (exemplu demo)
+        </li>
+        <li>
+            Mastercard **** 1031 – card secundar (exemplu demo)
+        </li>
+    </ul>
+
+    <p>
+        În versiunea reală, aici vei putea:
+    </p>
+    <ul>
+        <li>adauga un card nou prin procesatorul de plăți (ex. NETOPIA, Stripe etc.);</li>
+        <li>seta cardul implicit pentru plățile viitoare;</li>
+        <li>șterge metode de plată pe care nu le mai folosești.</li>
+    </ul>
+</section>
+
+</body>
+</html>

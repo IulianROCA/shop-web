@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ro" xmlns:th="http://www.thymeleaf.org">
+
+<head th:replace="layout/head :: head(${pageTitle})"></head>
+
+<body th:replace="layout/base :: layout(~{::section})">
+
+<section class="card">
+    <h2>Comenzile mele</h2>
+
+    <p>
+        Aceasta este macheta paginii unde vor fi afișate comenzile tale.
+        Momentan este doar interfață de test, fără date reale dintr-o bază de date.
+    </p>
+
+    <ul>
+        <li>Comanda #10001 – plasată la 01.12.2025 – status: Livrată</li>
+        <li>Comanda #10002 – plasată la 03.12.2025 – status: În curs de procesare</li>
+    </ul>
+
+    <p>
+        În varianta completă, aici vei putea vedea:
+    </p>
+    <ul>
+        <li>lista tuturor comenzilor tale;</li>
+        <li>detalii pentru fiecare comandă (produse, prețuri, adresă);</li>
+        <li>statusul comenzii (în curs, expediată, livrată);</li>
+        <li>link către factura sau detalii de plată.</li>
+    </ul>
+</section>
+
+</body>
+</html>

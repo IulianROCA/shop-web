@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ro" xmlns:th="http://www.thymeleaf.org">
+
+<head th:replace="layout/head :: head(${pageTitle})"></head>
+
+<body th:replace="layout/base :: layout(~{::section})">
+
+<section class="card">
+    <h2>Coșul de cumpărături</h2>
+
+    <p>
+        Aceasta este macheta interfeței pentru coșul de cumpărături.
+        În versiunea reală, aici vor apărea produsele adăugate, cantitățile
+        și totalul comenzii.
+    </p>
+
+    <p>
+        Momentan, nu există produse reale în coș – lista de mai jos este doar un exemplu demo.
+    </p>
+
+    <h3>Produse în coș (exemplu demo)</h3>
+    <ul>
+        <li>Produs A – 1 x 99 lei</li>
+        <li>Produs B – 2 x 49 lei</li>
+    </ul>
+
+    <p>Subtotal: 197 lei</p>
+    <p>Transport: 15 lei</p>
+    <p><strong>Total: 212 lei</strong></p>
+
+    <p>
+        <a class="button button--secondary" th:href="@{/products}">
+            Continuă cumpărăturile
+        </a>
+        <a class="button" th:href="@{/checkout}">
+            Continuă la checkout
+        </a>
+    </p>
+</section>
+
+</body>
+</html>

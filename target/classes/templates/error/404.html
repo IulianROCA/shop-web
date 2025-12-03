@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ro" xmlns:th="http://www.thymeleaf.org">
+
+<head th:replace="layout/head :: head('Pagina nu a fost găsită')"></head>
+
+<body th:replace="layout/base :: layout(~{::section})">
+
+<section class="card" style="text-align: center;">
+    <h2>404 – Pagina nu a fost găsită</h2>
+    <p>Ne pare rău, pagina pe care o cauți nu există sau a fost mutată.</p>
+
+    <p style="margin-top: 1rem;">
+        <a href="/" class="nav__item">Înapoi la Acasă</a> |
+        <a href="/products" class="nav__item">Vezi produsele</a>
+    </p>
+</section>
+
+</body>
+</html>

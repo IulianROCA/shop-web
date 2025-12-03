@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ro" xmlns:th="http://www.thymeleaf.org">
+<body>
+<header th:fragment="header" class="header">
+    <h1 class="header__title">Magazin Laser – prototip</h1>
+
+    <nav class="nav">
+        <!-- Meniu principal (stânga) -->
+        <a th:href="@{/}" class="nav__item">Acasă</a>
+        <a th:href="@{/about}" class="nav__item">Despre</a>
+        <a th:href="@{/products}" class="nav__item">Produse</a>
+        <a th:href="@{/contact}" class="nav__item">Contact</a>
+
+        <!-- Spacer care împinge zona din dreapta -->
+        <span class="nav__spacer"></span>
+
+        <!-- Coș -->
+        <a th:href="@{/cart}" class="nav__item nav__cart">
+            Coș
+            <span class="nav__cart-badge">0</span>
+        </a>
+
+        <!-- Link Admin (pentru dezvoltare; ulterior va fi protejat) -->
+        <a th:href="@{/admin}" class="nav__item nav__admin">
+            Admin
+        </a>
+
+        <!-- Meniul de cont -->
+        <div th:replace="layout/account-menu :: accountMenu"></div>
+    </nav>
+</header>
+</body>
+</html>

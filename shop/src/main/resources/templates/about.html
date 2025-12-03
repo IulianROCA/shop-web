@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ro" xmlns:th="http://www.thymeleaf.org">
+
+<head th:replace="layout/head :: head(${pageTitle})"></head>
+
+<body th:replace="layout/base :: layout(~{::section})">
+
+<section class="card">
+    <h2>Despre acest magazin</h2>
+
+    <p>
+        Acesta este un magazin în dezvoltare, construit pas cu pas cu Spring Boot și Thymeleaf.
+        Aici vom adăuga treptat informații despre produse, producție, proiecte și modul de lucru.
+    </p>
+</section>
+
+</body>
+</html>

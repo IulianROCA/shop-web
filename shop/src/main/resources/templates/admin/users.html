@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ro" xmlns:th="http://www.thymeleaf.org">
+
+<head th:replace="layout/head :: head(${pageTitle})"></head>
+
+<body th:replace="layout/base :: layout(~{::section})">
+
+<section class="card">
+    <h2>Admin – Utilizatori</h2>
+
+    <p>
+        Aceasta este macheta paginii de administrare a utilizatorilor.
+        Momentan nu există date reale, doar structura demo.
+    </p>
+
+    <table class="table">
+        <thead>
+        <tr>
+            <th>ID</th>
+            <th>Nume</th>
+            <th>E-mail</th>
+            <th>Rol</th>
+            <th>Status</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="table__row">
+            <td>1</td>
+            <td>Iulian Demo</td>
+            <td>iulian.demo@example.com</td>
+            <td>Administrator</td>
+            <td>
+                <span class="badge badge--status-active">Activ</span>
+            </td>
+        </tr>
+        <tr class="table__row">
+            <td>2</td>
+            <td>Utilizator Demo</td>
+            <td>user.demo@example.com</td>
+            <td>Utilizator</td>
+            <td>
+                <span class="badge badge--status-active">Activ</span>
+            </td>
+        </tr>
+        <tr class="table__row">
+            <td>3</td>
+            <td>Cont blocat</td>
+            <td>blocked.user@example.com</td>
+            <td>Utilizator</td>
+            <td>
+                <span class="badge badge--status-disabled">Dezactivat</span>
+            </td>
+        </tr>
+        </tbody>
+    </table>
+
+    <p>
+        În versiunea completă, aici vei putea gestiona rolurile utilizatorilor
+        și vei putea activa sau dezactiva accesul la magazin.
+    </p>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ro" xmlns:th="http://www.thymeleaf.org">
+
+<head th:replace="layout/head :: head(${pageTitle})"></head>
+
+<body th:replace="layout/base :: layout(~{::section})">
+
+<section class="card">
+    <h2 th:text="${heading}">Politică de Confidențialitate</h2>
+
+    <p th:text="${introText}">
+        Aceasta este versiunea inițială a paginii Politică de Confidențialitate.
+    </p>
+
+    <p>
+        În versiunea finală vei descrie:
+    </p>
+    <ul>
+        <li>ce date personale colectezi;</li>
+        <li>în ce scop (comenzi, facturare, comunicare);</li>
+        <li>cât timp păstrezi datele;</li>
+        <li>către cine pot fi transmise (ex: curieri);</li>
+        <li>drepturile utilizatorului (acces, ștergere etc.).</li>
+    </ul>
+</section>
+
+</body>
+</html>

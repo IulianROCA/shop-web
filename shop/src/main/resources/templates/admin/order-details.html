@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ro" xmlns:th="http://www.thymeleaf.org">
+
+<head th:replace="layout/head :: head(${pageTitle})"></head>
+
+<body th:replace="layout/base :: layout(~{::section})">
+
+<section class="card" th:object="${order}">
+    <h2>Admin – Detalii comandă</h2>
+
+    <p>
+        <strong>ID comandă:</strong>
+        <span th:text="*{orderNumber}">#10001</span>
+    </p>
+
+    <p>
+        <strong>Utilizator:</strong>
+        <span th:text="*{customerName}">demo-user</span>
+    </p>
+
+    <p>
+        <strong>Data:</strong>
+        <span th:text="*{orderDate}">01.12.2025</span>
+    </p>
+
+    <p>
+        <strong>Status:</strong>
+        <span class="badge"
+              th:classappend="' ' + *{status.cssClass}"
+              th:text="*{status.displayName}">
+            Livrată
+        </span>
+    </p>
+
+    <p>
+        <strong>Total comandă:</strong>
+        <span th:text="*{totalAmount} + ' lei'">212 lei</span>
+    </p>
+
+    <hr/>
+
+    <h3>Produse în comandă</h3>
+
+    <table class="table">
+        <thead>
+        <tr>
+            <th>Produs</th>
+            <th>Cantitate</th>
+            <th>Preț unitar</th>
+            <th>Total linie</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="table__row" th:each="item : *{items}">
+            <td th:text="${item.productName}">Produs demo</td>
+            <td th:text="${item.quantity}">1</td>
+            <td th:text="${item.unitPrice} + ' lei'">120 lei</td>
+            <td th:text="${item.lineTotal} + ' lei'">120 lei</td>
+        </tr>
+        </tbody>
+    </table>
+
+    <p>
+        <a th:href="@{/admin/orders}">Înapoi la lista de comenzi</a>
+    </p>
+</section>
+
+</body>
+</html>

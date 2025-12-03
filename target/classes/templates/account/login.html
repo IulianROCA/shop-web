@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ro" xmlns:th="http://www.thymeleaf.org">
+
+<head th:replace="layout/head :: head(${pageTitle})"></head>
+
+<body th:replace="layout/base :: layout(~{::section})">
+
+<section class="card">
+    <h2>Autentificare</h2>
+
+    <p>
+        Autentifică-te în contul tău pentru a vedea proiectele și comenzile salvate.
+    </p>
+
+    <form th:action="@{/account/login}" method="post" class="contact-form">
+
+        <div>
+            <label for="email">Adresă de e-mail</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+
+        <div>
+            <label for="password">Parolă</label>
+            <input type="password" id="password" name="password" required>
+        </div>
+
+        <button type="submit">
+            Autentificare
+        </button>
+
+        <p>
+            Nu ai încă un cont?
+            <a th:href="@{/account/register}">Creează-ți un cont aici.</a>
+        </p>
+    </form>
+
+    <div class="auth-social">
+        <div class="auth-social__separator">
+            <span>SAU</span>
+        </div>
+
+        <div class="auth-social__buttons">
+            <a th:href="@{/oauth2/authorization/google}"
+               class="button button--social button--google"
+               role="button">
+                Continuă cu Google
+            </a>
+
+            <a th:href="@{/oauth2/authorization/facebook}"
+               class="button button--social button--facebook"
+               role="button">
+                Continuă cu Facebook
+            </a>
+        </div>
+    </div>
+
+</section>
+
+</body>
+</html>

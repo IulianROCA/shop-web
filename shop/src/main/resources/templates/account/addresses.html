@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ro" xmlns:th="http://www.thymeleaf.org">
+
+<head th:replace="layout/head :: head(${pageTitle})"></head>
+
+<body th:replace="layout/base :: layout(~{::section})">
+
+<section class="card">
+    <h2>Adresele mele</h2>
+
+    <p>
+        Aceasta este macheta paginii pentru gestionarea adreselor de livrare și facturare.
+        Momentan este doar interfață, fără salvare reală în bază de date.
+    </p>
+
+    <h3>Adrese de livrare</h3>
+    <ul>
+        <li>Adresă principală de livrare (exemplu demo)</li>
+        <li>Adresă secundară de livrare (exemplu demo)</li>
+    </ul>
+
+    <h3>Adrese de facturare</h3>
+    <ul>
+        <li>Adresă principală de facturare (exemplu demo)</li>
+    </ul>
+
+    <p>
+        În varianta completă, aici vei putea:
+    </p>
+    <ul>
+        <li>adauga o adresă nouă de livrare sau facturare;</li>
+        <li>marca o adresă ca implicită pentru livrare;</li>
+        <li>edita sau șterge adrese existente.</li>
+    </ul>
+</section>
+
+</body>
+</html>

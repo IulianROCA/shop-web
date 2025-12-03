@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ro" xmlns:th="http://www.thymeleaf.org">
+
+<head th:replace="layout/head :: head(${pageTitle})"></head>
+
+<body th:replace="layout/base :: layout(~{::section})">
+
+<section class="card">
+    <h2>Panou administrare</h2>
+
+    <p>
+        Aceasta este macheta panoului de administrare al magazinului.
+        Momentan este doar interfață, fără logica de autentificare sau roluri.
+    </p>
+
+    <h3>Secțiuni disponibile</h3>
+    <ul>
+        <li><a th:href="@{/admin/products}">Gestionare produse</a></li>
+        <li><a th:href="@{/admin/orders}">Gestionare comenzi</a></li>
+        <li><a th:href="@{/admin/users}">Gestionare utilizatori</a></li>
+    </ul>
+
+    <p>
+        În versiunea completă, această zonă va fi accesibilă doar utilizatorilor
+        cu rol de administrator și va fi protejată prin mecanisme de securitate (Spring Security).
+    </p>
+</section>
+
+</body>
+</html>

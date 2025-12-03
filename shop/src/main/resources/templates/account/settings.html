@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="ro" xmlns:th="http://www.thymeleaf.org">
+
+<head th:replace="layout/head :: head(${pageTitle})"></head>
+
+<body th:replace="layout/base :: layout(~{::section})">
+
+<section class="card">
+    <h2>Setări cont</h2>
+
+    <p>
+        Aceasta este macheta paginii pentru setările contului.
+        Momentan este doar interfață, fără funcționalitate reală.
+    </p>
+
+    <h3>Schimbare parolă</h3>
+    <ul>
+        <li>Formular pentru parolă veche și parolă nouă (în viitor)</li>
+    </ul>
+
+    <h3>Preferințe</h3>
+    <ul>
+        <li>Notificări prin e-mail (inactiv – demo)</li>
+        <li>Preferințe de afişare (demo)</li>
+    </ul>
+
+    <p>
+        În versiunea completă, vei putea edita:
+    </p>
+    <ul>
+        <li>parola contului;</li>
+        <li>preferințe de notificări;</li>
+        <li>alte setări ale contului.</li>
+    </ul>
+</section>
+
+</body>
+</html>

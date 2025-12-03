@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ro" xmlns:th="http://www.thymeleaf.org">
+
+<head th:replace="layout/head :: head(${pageTitle})"></head>
+
+<body th:replace="layout/base :: layout(~{::section})">
+
+<section class="card">
+    <h2>Deconectare</h2>
+
+    <p>
+        Aceasta este macheta paginii de deconectare. Momentan nu există o
+        logică reală de logout implementată (sesiune, securitate), este doar
+        interfață de test.
+    </p>
+
+    <p>
+        În versiunea completă, aici vei fi redirecționat după ce sistemul:
+    </p>
+    <ul>
+        <li>închide sesiunea utilizatorului;</li>
+        <li>șterge cookie-urile de autentificare (dacă este cazul);</li>
+        <li>marchează utilizatorul ca „delogat” în sistemul de securitate.</li>
+    </ul>
+
+    <p>
+        Pentru moment, te poți considera „deconectat” simbolic și poți reveni
+        la <a th:href="@{/}">pagina principală</a> sau te poți
+        <a th:href="@{/account/login}">autentifica din nou</a>.
+    </p>
+</section>
+
+</body>
+</html>

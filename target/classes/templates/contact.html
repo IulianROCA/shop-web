@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ro" xmlns:th="http://www.thymeleaf.org">
+
+<head th:replace="layout/head :: head(${pageTitle})"></head>
+
+<body th:replace="layout/base :: layout(~{::section})">
+
+<section class="card">
+    <h2 th:text="${heading}">Contact</h2>
+
+    <p th:text="${introText}">
+        Aici va fi textul introductiv pentru contact.
+    </p>
+
+    <form>
+        <div style="margin-bottom: 0.75rem;">
+            <label for="name">Nume</label><br>
+            <input id="name" name="name" type="text" style="width: 100%; padding: 0.4rem;">
+        </div>
+
+        <div style="margin-bottom: 0.75rem;">
+            <label for="email">Email</label><br>
+            <input id="email" name="email" type="email" style="width: 100%; padding: 0.4rem;">
+        </div>
+
+        <div style="margin-bottom: 0.75rem;">
+            <label for="message">Mesaj</label><br>
+            <textarea id="message" name="message" rows="4" style="width: 100%; padding: 0.4rem;"></textarea>
+        </div>
+
+        <button type="button" style="padding: 0.5rem 1rem; cursor: default;">
+            Trimitere (nefuncțional)
+        </button>
+    </form>
+</section>
+
+</body>
+</html>

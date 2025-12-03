@@ -1,0 +1,31 @@
+/* =========================================
+   FOOTER
+   ========================================= */
+
+.footer {
+    background-color: #111827;
+    color: #9ca3af;
+    padding: 1rem 1.5rem;
+    margin-top: 2rem;
+    text-align: center;
+}
+
+.footer__links {
+    margin-bottom: 0.5rem;
+}
+
+.footer__links a {
+    color: #9ca3af;
+    margin: 0 0.5rem;
+    text-decoration: none;
+    font-size: 0.85rem;
+}
+
+.footer__links a:hover {
+    color: #ffffff;
+}
+
+.footer__copy {
+    font-size: 0.75rem;
+    margin: 0;
+}

@@ -1,0 +1,75 @@
+/* =========================================
+   ADMIN – TABEL & BADGE
+   ========================================= */
+
+/* Tabel generic pentru liste în admin */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    font-size: 0.9rem;
+}
+
+.table thead {
+    background-color: #f9fafb;
+}
+
+.table th {
+    text-align: left;
+    padding: 0.5rem 0.75rem;
+    font-weight: 600;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.table td {
+    padding: 0.5rem 0.75rem;
+    border-bottom: 1px solid #e5e7eb;
+    vertical-align: top;
+}
+
+.table__row:hover {
+    background-color: #f9fafb;
+}
+
+/* Badge generic pentru statusuri */
+.badge {
+    display: inline-block;
+    padding: 0.15rem 0.5rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+/* Status comenzi */
+
+.badge--status-delivered {
+    background-color: #ecfdf3;
+    color: #166534;
+    border: 1px solid rgba(34, 197, 94, 0.3);
+}
+
+.badge--status-processing {
+    background-color: #fffbeb;
+    color: #92400e;
+    border: 1px solid rgba(245, 158, 11, 0.4);
+}
+
+.badge--status-cancelled {
+    background-color: #fef2f2;
+    color: #991b1b;
+    border: 1px solid rgba(239, 68, 68, 0.4);
+}
+
+/* Status utilizatori */
+
+.badge--status-active {
+    background-color: #ecfdf3;
+    color: #166534;
+    border: 1px solid rgba(34, 197, 94, 0.3);
+}
+
+.badge--status-disabled {
+    background-color: #f3f4f6;
+    color: #4b5563;
+    border: 1px solid #d1d5db;
+}

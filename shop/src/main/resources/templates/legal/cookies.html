@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ro" xmlns:th="http://www.thymeleaf.org">
+
+<head th:replace="layout/head :: head(${pageTitle})"></head>
+
+<body th:replace="layout/base :: layout(~{::section})">
+
+<section class="card">
+    <h2 th:text="${heading}">Politică de Cookies</h2>
+
+    <p th:text="${introText}">
+        Aceasta este versiunea inițială a paginii Politică de Cookies.
+    </p>
+
+    <p>
+        În versiunea finală vei explica:
+    </p>
+    <ul>
+        <li>ce sunt cookie-urile;</li>
+        <li>ce tipuri de cookie-uri folosește site-ul;</li>
+        <li>cât timp sunt păstrate;</li>
+        <li>cum pot fi dezactivate din browser.</li>
+    </ul>
+</section>
+
+</body>
+</html>

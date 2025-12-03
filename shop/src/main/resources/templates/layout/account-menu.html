@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ro" xmlns:th="http://www.thymeleaf.org">
+<body>
+
+<div th:fragment="accountMenu" class="nav__account">
+
+    <input type="checkbox" id="accountMenuToggle" class="nav__account-checkbox"/>
+
+    <label for="accountMenuToggle" class="nav__item nav__item--account-toggle">
+        Cont
+        <span>▾</span>
+    </label>
+
+    <div class="nav__account-menu">
+        <a th:href="@{/account/register}" class="nav__account-link">
+            Înregistrare
+        </a>
+        <a th:href="@{/account/login}" class="nav__account-link">
+            Autentificare
+        </a>
+        <a th:href="@{/account/profile}" class="nav__account-link">
+            Profil
+        </a>
+        <a th:href="@{/account/addresses}" class="nav__account-link">
+            Adrese
+        </a>
+        <a th:href="@{/account/orders}" class="nav__account-link">
+            Comenzi
+        </a>
+        <a th:href="@{/account/payments}" class="nav__account-link">
+            Metode de plată
+        </a>
+        <a th:href="@{/account/settings}" class="nav__account-link">
+            Setări cont
+        </a>
+        <a th:href="@{/account/logout}" class="nav__account-link">
+            Deconectare
+        </a>
+    </div>
+</div>
+
+</body>
+</html>

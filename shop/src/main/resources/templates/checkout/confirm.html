@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ro" xmlns:th="http://www.thymeleaf.org">
+
+<head th:replace="layout/head :: head(${pageTitle})"></head>
+
+<body th:replace="layout/base :: layout(~{::section})">
+
+<section class="card">
+    <h2>Comanda a fost trimisă</h2>
+
+    <div class="alert alert--success">
+        <p>
+            Comanda ta a fost înregistrată cu succes. În versiunea completă, aici vei vedea
+            numărul comenzii și detalii preluate de la procesatorul de plăți.
+        </p>
+    </div>
+
+    <h3>Sumar comandă (exemplu demo)</h3>
+    <ul>
+        <li>Produs A – 1 x 99 lei</li>
+        <li>Produs B – 2 x 49 lei</li>
+    </ul>
+
+    <p>Subtotal: 197 lei</p>
+    <p>Transport: 15 lei</p>
+    <p><strong>Total: 212 lei</strong></p>
+
+    <p>
+        Poți vedea toate comenzile tale în secțiunea
+        <a th:href="@{/account/orders}">Comenzi</a>.
+    </p>
+
+    <p>
+        <a class="button" th:href="@{/}">Înapoi la pagina principală</a>
+    </p>
+</section>
+
+</body>
+</html>

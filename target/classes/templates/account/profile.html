@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ro" xmlns:th="http://www.thymeleaf.org">
+
+<head th:replace="layout/head :: head(${pageTitle})"></head>
+
+<body th:replace="layout/base :: layout(~{::section})">
+
+<section class="card">
+    <h2>Profilul meu</h2>
+
+    <p>
+        Aceasta este pagina de profil a utilizatorului. Deocamdată afișăm doar
+        o structură simplă; mai târziu vom completa cu date reale din cont.
+    </p>
+
+    <ul>
+        <li>Nume complet</li>
+        <li>Adresă de e-mail</li>
+        <li>Setări cont (parolă, preferințe)</li>
+    </ul>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ro" xmlns:th="http://www.thymeleaf.org">
+
+<head th:replace="layout/head :: head(${pageTitle})"></head>
+
+<body th:replace="layout/base :: layout(~{::section})">
+
+<section class="card">
+    <h2>Admin – Comenzi</h2>
+
+    <p>
+        Aceasta este macheta paginii de administrare a comenzilor.
+        Momentan afișăm doar structură de test, fără date reale.
+    </p>
+
+    <table class="table">
+        <thead>
+        <tr>
+            <th>ID comandă</th>
+            <th>Utilizator</th>
+            <th>Data</th>
+            <th>Status</th>
+            <th>Total</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="table__row">
+            <td>#10001</td>
+            <td>demo-user</td>
+            <td>01.12.2025</td>
+            <td>
+                <span class="badge badge--status-delivered">Livrată</span>
+            </td>
+            <td>212 lei</td>
+        </tr>
+        <tr class="table__row">
+            <td>#10002</td>
+            <td>demo-user2</td>
+            <td>03.12.2025</td>
+            <td>
+                <span class="badge badge--status-processing">În curs de procesare</span>
+            </td>
+            <td>145 lei</td>
+        </tr>
+        <tr class="table__row">
+            <td>#10003</td>
+            <td>demo-user3</td>
+            <td>05.12.2025</td>
+            <td>
+                <span class="badge badge--status-cancelled">Anulată</span>
+            </td>
+            <td>89 lei</td>
+        </tr>
+        </tbody>
+    </table>
+
+    <p>
+        În versiunea reală, aici vei putea filtra comenzile după status, utilizator,
+        perioadă și vei putea actualiza statusul acestora.
+    </p>
+</section>
+
+</body>
+</html>

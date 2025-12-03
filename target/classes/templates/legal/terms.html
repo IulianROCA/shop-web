@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ro" xmlns:th="http://www.thymeleaf.org">
+
+<head th:replace="layout/head :: head(${pageTitle})"></head>
+
+<body th:replace="layout/base :: layout(~{::section})">
+
+<section class="card">
+    <h2 th:text="${heading}">Termeni și Condiții</h2>
+
+    <p th:text="${introText}">
+        Aceasta este versiunea inițială a paginii Termeni și Condiții.
+    </p>
+
+    <p>
+        În versiunea finală, aici vor apărea toate detaliile legale legate de:
+        plasarea comenzilor, livrare, retururi, drepturile și obligațiile clientului etc.
+    </p>
+</section>
+
+</body>
+</html>

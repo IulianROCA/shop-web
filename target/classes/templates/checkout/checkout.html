@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ro" xmlns:th="http://www.thymeleaf.org">
+
+<head th:replace="layout/head :: head(${pageTitle})"></head>
+
+<body th:replace="layout/base :: layout(~{::section})">
+
+<section class="card">
+    <h2>Finalizare comandă</h2>
+
+    <p>
+        Aceasta este macheta paginii de checkout. Momentan este doar interfață,
+        fără funcționalitate reală.
+    </p>
+
+    <!-- 1. DETALII PERSONALE -->
+    <h3>Detalii personale</h3>
+    <form class="contact-form">
+        <div>
+            <label for="fullName">Nume complet</label>
+            <input type="text" id="fullName" name="fullName" placeholder="Ex: Iulian Roca">
+        </div>
+
+        <div>
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="exemplu@mail.com">
+        </div>
+
+        <div>
+            <label for="phone">Telefon</label>
+            <input type="text" id="phone" name="phone" placeholder="07xx xxx xxx">
+        </div>
+    </form>
+
+    <!-- 2. ADRESĂ DE LIVRARE -->
+    <h3>Adresă de livrare</h3>
+    <ul>
+        <li>Adresă principală (demo)</li>
+        <li>Adresă secundară (demo)</li>
+        <li><a href="/account/addresses">Gestionează adresele</a></li>
+    </ul>
+
+    <!-- 3. METODĂ DE PLATĂ -->
+    <h3>Metoda de plată</h3>
+    <ul>
+        <li>Card VISA **** 4242 (exemplu)</li>
+        <li>Mastercard **** 1031 (exemplu)</li>
+        <li>Plata la livrare (exemplu)</li>
+        <li><a href="/account/payments">Gestionează metodele de plată</a></li>
+    </ul>
+
+    <!-- 4. SUMAR COMANDĂ -->
+    <h3>Sumar comandă</h3>
+    <p>Produse comandate:</p>
+    <ul>
+        <li>Produs A – 1 x 99 lei</li>
+        <li>Produs B – 2 x 49 lei</li>
+    </ul>
+
+    <p>Subtotal: 197 lei</p>
+    <p>Transport: 15 lei</p>
+    <p><strong>Total: 212 lei</strong></p>
+
+    <!-- 5. BUTON FINAL -->
+    <p>
+        <a class="button" th:href="@{/checkout/confirm}">Trimite comanda</a>
+    </p>
+
+</section>
+
+</body>
+</html>

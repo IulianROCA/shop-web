@@ -1,0 +1,131 @@
+/* =========================================
+   HEADER
+   ========================================= */
+
+.header {
+    background-color: #111827;
+    color: #ffffff;
+    padding: 0.75rem 1.5rem;
+}
+
+.header__title {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+/* =========================================
+   NAVBAR
+   ========================================= */
+
+.nav {
+    margin-top: 0.5rem;
+    display: flex;
+    align-items: center;
+}
+
+.nav__item {
+    color: #9ca3af;
+    margin-right: 1rem;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.nav__item:hover {
+    color: #ffffff;
+}
+
+.nav__spacer {
+    flex: 1;
+}
+
+/* Coș */
+
+.nav__cart {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0.15rem 0.6rem;
+    border-radius: 9999px;
+    border: 1px solid #4b5563;
+    font-size: 0.85rem;
+}
+
+.nav__cart-badge {
+    background-color: #ef4444;
+    color: #ffffff;
+    border-radius: 9999px;
+    padding: 0 0.4rem;
+    font-size: 0.75rem;
+    min-width: 1.25rem;
+    text-align: center;
+}
+
+.nav__cart:hover {
+    background-color: #1f2937;
+    color: #ffffff;
+}
+
+/* Link admin */
+
+.nav__admin {
+    font-size: 0.85rem;
+    padding: 0.15rem 0.6rem;
+    border-radius: 9999px;
+    border: 1px solid #4b5563;
+}
+
+.nav__admin:hover {
+    background-color: #1f2937;
+    color: #ffffff;
+}
+
+/* Dropdown Cont */
+
+.nav__account {
+    position: relative;
+}
+
+.nav__account-checkbox {
+    display: none;
+}
+
+.nav__item--account-toggle {
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    cursor: pointer;
+}
+
+.nav__item--account-toggle span {
+    font-size: 0.7rem;
+}
+
+.nav__account-menu {
+    position: absolute;
+    right: 0;
+    top: 100%;
+    margin-top: 0.5rem;
+    background-color: #111827;
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.5rem;
+    min-width: 160px;
+    display: none;
+    z-index: 10;
+}
+
+.nav__account-checkbox:checked ~ .nav__account-menu {
+    display: flex;
+    flex-direction: column;
+}
+
+.nav__account-link {
+    color: #d1d5db;
+    padding: 0.25rem 0;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.nav__account-link:hover {
+    color: #ffffff;
+}
